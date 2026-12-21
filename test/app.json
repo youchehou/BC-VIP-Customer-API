@@ -1,0 +1,39 @@
+{
+  "id": "f3e2d1c0-7a8b-4c9d-a5e4-2b3c4d5e6f7a",
+  "name": "BC VIP Customer API Test",
+  "publisher": "Youchehou Ngouh",
+  "version": "1.0.0.0",
+  "brief": "Autonomous ATDD unit tests for BC VIP Customer API.",
+  "description": "Unit tests verifying VIP Tier Interface multipliers, credit review date updates, and Read Scale-Out API Query filtering.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [
+    {
+      "id": "4748233f-6d8b-4aba-b7ee-351bbb951b9f",
+      "name": "BC VIP Customer API",
+      "publisher": "Youchehou Ngouh",
+      "version": "1.0.0.0"
+    }
+  ],
+  "screenshots": [],
+  "platform": "29.0.0.0",
+  "application": "29.0.0.0",
+  "idRanges": [
+    {
+      "from": 50250,
+      "to": 50299
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "18.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
